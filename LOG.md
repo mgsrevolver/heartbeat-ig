@@ -73,3 +73,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-11-26 | 2026-11-26-pulse-transcript-to-course | Feature, shown | Video (54s incl. 3s stinger), source: Pulse Transforms Walkthroughs into Online Courses (Spring Townhall, Nick, Product), cover: night type-led gradient words | previewed | | |
 | 2026-11-27 | 2026-11-27-black-friday-build-grow | Promotion | Carousel (5), cover: gradient type-led | posted | 18134766082683275 | |
 | 2026-11-28 | 2026-11-28-passwordless-login | Feature, shown | Video (18s incl. 3s stinger), source: Passwordless Login (February Townhall, Murtaza), cover: cream type-led, pink highlight | previewed | 6b0adffca92844833fcaffee | |
+| 2026-11-29 | 2026-11-29-email-list-yours | Playbook / tips | Carousel (6), cover: cream type-led + inbox card mock | previewed | | |
