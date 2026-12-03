@@ -77,3 +77,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-11-30 | 2026-11-30-launch-faster-validate-first | Playbook / tips | Video (25s incl. 3s stinger), source: Launch Faster, Validate First (Alex, NocodeHackers), cover: night type-led gradient words | previewed | | |
 | 2026-12-01 | 2026-12-01-known-for | Featured community | Carousel (5), cover: listing screenshot + type | posted | 18143371222529578 | |
 | 2026-12-02 | 2026-12-02-pulse-memory | Feature, shown | Video (33s incl. 3s stinger), source: Pulse Now Has Memory (February Townhall, Nick, Product), cover: cream type-led, gradient highlight | publishing | c0873b60-8333-4ea8-8703-b9a9ce9ecc6f | |
+| 2026-12-03 | 2026-12-03-four-more-niches | Unusual use cases | Carousel (6), cover: night type-led + logo row | previewed | | |
