@@ -31,3 +31,4 @@ One row per video draft, newest first, so no clip runs twice. A clip counts as u
 | 2026-11-28 | 2026-11-28-passwordless-login | 69852531111a278997876b44 | Passwordless Login: More Secure, Less Friction (February Townhall, Murtaza) | 907-15738 + 3s light stinger | 6b0adffca92844833fcaffee | drafted |
 | 2026-11-30 | 2026-11-30-launch-faster-validate-first | 679bfd3827fd10aa6e1fdb65 | Launch Faster, Validate First (Alex, NocodeHackers) | 25605-46787 (starts 'we spent a lot of time to launch') + 3s light stinger | 6b0d833b94c226263165bf62 | drafted |
 | 2026-12-02 | 2026-12-02-pulse-memory | 69852531111a278997876bd2 | Pulse Now Has Memory (February Townhall, Nick) | 4741-34425 + 3s light stinger | 6b1025f872b23ce3eaa0f3ab | drafted |
+| 2026-12-04 | 2026-12-04-pulse-cancel-flow | 69e1552619a4c12173839ed8 | Optimize Cancellation Flow with Pulse (Spring Townhall 2026, Nick) | 15520-44966 + 3s light stinger | 6b12c8d0fab5a8fe3af08e99 | drafted |
