@@ -78,4 +78,5 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-01 | 2026-12-01-known-for | Featured community | Carousel (5), cover: listing screenshot + type | posted | 18143371222529578 | |
 | 2026-12-02 | 2026-12-02-pulse-memory | Feature, shown | Video (33s incl. 3s stinger), source: Pulse Now Has Memory (February Townhall, Nick, Product), cover: cream type-led, gradient highlight | publishing | c0873b60-8333-4ea8-8703-b9a9ce9ecc6f | |
 | 2026-12-03 | 2026-12-03-four-more-niches | Unusual use cases | Carousel (6), cover: night type-led + logo row | previewed | | |
-| 2026-12-04 | 2026-12-04-pulse-cancel-flow | Feature, shown | Video (32s incl. 3s stinger), source: Optimize Cancellation Flow with Pulse (Spring Townhall, Nick, Product), cover: gradient type-led | previewed | 6b12c8d0fab5a8fe3af08e99 | |
+| 2026-12-04 | 2026-12-04-pulse-cancel-flow | Feature, shown | Video (32s incl. 3s stinger), source: Optimize Cancellation Flow with Pulse (Spring Townhall, Nick, Product), cover: gradient type-led | dropped (Clay: wanted last-call BFCM post instead) | 6b12c8d0fab5a8fe3af08e99 | |
+| 2026-12-04 | 2026-12-04-last-call-bfcm | Promotion | Carousel (4), cover: gradient type-led | previewed | | |
