@@ -80,3 +80,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-03 | 2026-12-03-four-more-niches | Unusual use cases | Carousel (6), cover: night type-led + logo row | previewed | | |
 | 2026-12-04 | 2026-12-04-pulse-cancel-flow | Feature, shown | Video (32s incl. 3s stinger), source: Optimize Cancellation Flow with Pulse (Spring Townhall, Nick, Product), cover: gradient type-led | dropped (Clay: wanted last-call BFCM post instead) | 6b12c8d0fab5a8fe3af08e99 | |
 | 2026-12-04 | 2026-12-04-last-call-bfcm | Promotion | Carousel (4), cover: gradient type-led | declined (Clay posting his own image) | | |
+| 2026-12-05 | 2026-12-05-love-your-program | Playbook / tips | Video (49s incl. 3s stinger), source: Membership Success: Passion & Commitment (Lisa, Membership Coach webinar), cover: night type-led gradient word | previewed | | |
