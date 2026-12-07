@@ -82,4 +82,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-04 | 2026-12-04-last-call-bfcm | Promotion | Carousel (4), cover: gradient type-led | declined (Clay posting his own image) | | |
 | 2026-12-05 | 2026-12-05-love-your-program | Playbook / tips | Video (49s incl. 3s stinger), source: Membership Success: Passion & Commitment (Lisa, Membership Coach webinar), cover: night type-led gradient word | previewed | | |
 | 2026-12-06 | 2026-12-06-workflows-autopilot | Feature, shown | Carousel (5), cover: cream type-led + trigger/action card | previewed | | |
-| 2026-12-07 | 2026-12-07-onboarding-flexible | Feature, shown | Video (18s incl. 3s stinger), source: Customizable Onboarding (February Townhall, Murtaza), cover: gradient type-led | publishing | c120ce6f-0f78-408b-be71-7bc16781847e | |
+| 2026-12-07 | 2026-12-07-onboarding-flexible | Feature, shown | Video (18s incl. 3s stinger), source: Customizable Onboarding (February Townhall, Murtaza), cover: gradient type-led | posted | https://www.instagram.com/reel/Dgp8VPKILBf/ | |
