@@ -8,6 +8,7 @@
 
 Newest first. The routine adds these when Clay's reply contains a standing instruction.
 
+- 2026-12-07 (Clay, onboarding-flexible approval): Clay had to hand-fix the cut before it was usable. Hard and fast video rules: (1) 2 talking heads MAX. (2) If someone shares their screen, show it prominently (never cut a clip whose audio refers to a screen share we don't show, or keep the screen share visible). (3) Captions take 1/3 of the screen, high-contrast background, big type. Verify all three on the timeline before sending the preview.
 - 2026-12-02 (Clay, Pulse memory approval): Riverside video edit rules. (1) Remove filler words and ums as best you can. (2) In talking-head videos, especially town halls, keep 2 faces max: the speaker and Murtaza is usually safe. (3) Captions need a clean background, never over anyone's face. (4) Videos have up to 3 visual sections: the talking heads, big bold captions of the speaker readable against the background, and an optional space for the shared screen.
 - 2026-11-16 (Clay, merch approval): Video edits in Riverside should include the speaker name top left, caption highlight color pink, caption font size 64, and fast, short pacing. Clay applied these by hand to the merch clone; make them the default.
 - 2026-11-14 (Clay, Molly draft): Never use a pull quote that suggests Heartbeat or our approach "won't fly for a lot of folks", or any line that reads as doubt about the product. Cut clips before such lines and keep captions positive.
