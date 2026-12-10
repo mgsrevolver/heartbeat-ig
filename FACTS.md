@@ -6,6 +6,7 @@ Approved by Clay for marketing copy (Testimonials & Metrics Cheat Sheet, updated
 |---|---|
 | 37,000+ communities created on Heartbeat | "created", never "active" or "running" |
 | 7,000+ active communities | |
+| 7,000+ paying communities with under 100 members | Clay 2026-12-10, from HubSpot Community objects incl. AppSumo (7,100 under 100 of 7,900). Excluding AppSumo: 2,050 paying subscribers, 1,622 under 100, 428 at 100+. Use the 7,000+ figure only; don't publish the breakdown unless Clay says so. |
 | 13,000+ communities created in the last 12 months | |
 | 750,000+ members | cumulative |
 | 50+ countries | |
