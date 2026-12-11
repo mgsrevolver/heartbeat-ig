@@ -86,4 +86,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-08 | 2026-12-08-small-business-community | Featured community | Carousel (5), cover: community avatar on teal + cream hook band | previewed | | |
 | 2026-12-09 | 2026-12-09-summits-memberships-pair | Playbook / tips | Video (52s incl. 3s stinger), source: Summits & Memberships: A Powerful Pair (Krista Miller webinar), cover: night type-led + glow | previewed | | |
 | 2026-12-10 | 2026-12-10-paid-community-myths | Myth vs reality | Carousel (5), cover: cream type-led | previewed | | |
-| 2026-12-11 | 2026-12-11-events-human-connection | Feature, shown | Video (29s incl. 3s stinger), source: Boost Community Engagement with Events (July 2025 Townhall, Nick), cover: gradient type-led | previewed | | |
+| 2026-12-11 | 2026-12-11-events-human-connection | Feature, shown | Video (29s incl. 3s stinger), source: Boost Community Engagement with Events (July 2025 Townhall, Nick), cover: gradient type-led | posted | https://www.instagram.com/reel/Dg0OtZIBcy6/ | |
