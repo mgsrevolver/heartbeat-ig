@@ -88,4 +88,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-10 | 2026-12-10-paid-community-myths | Myth vs reality | Carousel (5), cover: cream type-led | previewed | | |
 | 2026-12-11 | 2026-12-11-events-human-connection | Feature, shown | Video (29s incl. 3s stinger), source: Boost Community Engagement with Events (July 2025 Townhall, Nick), cover: gradient type-led | posted | https://www.instagram.com/reel/Dg0OtZIBcy6/ | |
 | 2026-12-12 | 2026-12-12-creator-numbers | Proof in numbers | Carousel (6), cover: stat-card grid on cream | previewed | | |
-| 2026-12-13 | 2026-12-13-hearth-support | Customer story | Video (21s incl. 3s stinger), source: Heartbeat: Unmatched Support (Lea Turner, unnamed), cover: night type-led gradient word | previewed | | |
+| 2026-12-13 | 2026-12-13-hearth-support | Customer story | Video (21s incl. 3s stinger), source: Heartbeat: Unmatched Support (Lea Turner, unnamed), cover: night type-led gradient word | publishing | uploadId 9f2c5874-550b-4162-ac47-adb526449707 | |
