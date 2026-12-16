@@ -91,4 +91,5 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-13 | 2026-12-13-hearth-support | Customer story | Video (21s incl. 3s stinger), source: Heartbeat: Unmatched Support (Lea Turner, unnamed), cover: night type-led gradient word | publishing | uploadId 9f2c5874-550b-4162-ac47-adb526449707 | |
 | 2026-12-14 | 2026-12-14-medcomms-hub | Featured community | Carousel (5), cover: round avatar + type on cream | posted | media id 18119240768464636 | |
 | 2026-12-15 | 2026-12-15-molly-pulse-first-course | Feature, shown | Video (11s incl. 3s stinger), source: AI Assisted Course Creation (Molly Mahar, Stratejoy), cover: cream type-led, gradient highlight | publishing | uploadId fdb47e2e-f2cc-4cbf-9eb0-9ba4911c1894 (retry after reconnect; first upload 2420dff4 FAILED: PLATFORM_CONNECTION_EXPIRED) | |
-| 2026-12-16 | 2026-12-16-four-more-niches-2 | Unusual use cases | Carousel (6), cover: night type-led + 4 community avatars | previewed | | |
+| 2026-12-16 | 2026-12-16-four-more-niches-2 | Unusual use cases | Carousel (6) | dropped (Clay: do a different community) | | |
+| 2026-12-16 | 2026-12-16-tech-with-women-club | Featured community | Carousel (5), cover: gradient + community logo | previewed (revised) | | |
