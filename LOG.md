@@ -98,4 +98,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-19 | 2026-12-19-branded-app-no-apple-emails | Feature, shown | Video (27s incl. 3s stinger), source: Heartbeat App: Enterprise Features for All (Spring Townhall, Murtaza), cover: cream type-led, gradient word | previewed | | |
 | 2026-12-20 | 2026-12-20-before-first-paid-member | Playbook / tips | Carousel (5), cover: checklist cards on cream | previewed | | |
 | 2026-12-21 | 2026-12-21-fail-and-learn | Playbook / tips | Video (25s incl. 3s stinger), source: Embrace Failure, Learn, Move Forward (Lea Turner, unnamed), cover: night type-led gradient word | publishing | uploadId 509b037a-7e9a-4c02-aa84-5329060cb917 | |
-| 2026-12-22 | 2026-12-22-meilen-master | Featured community | Carousel (5), cover: gradient + community logo | previewed | | |
+| 2026-12-22 | 2026-12-22-meilen-master | Featured community | Carousel (5), cover: gradient + community logo | posted | media id 18661901617026619 | |
