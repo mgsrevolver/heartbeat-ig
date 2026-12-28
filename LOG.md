@@ -103,3 +103,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-24 | 2026-12-24-guest-list-templates | Featured community | Carousel (5), cover: cream big-number | previewed | | |
 | 2026-12-26 | 2026-12-26-not-a-solo-journey | Customer story | Video (16s incl. 3s stinger), source: Why Transformation Shouldn’t Be a Solo Journey (unnamed leader), cover: pink-orange gradient type-led | previewed | | |
 | 2026-12-27 | 2026-12-27-small-and-paid | Proof in numbers | Carousel (5), cover: night type-led big-number | previewed | | |
+| 2026-12-28 | 2026-12-28-apple-of-community | Feature, shown | Video (about 11s incl. 3s stinger), source: Heartbeat: The Apple of Community Platforms (Lea Turner, unnamed), cover: cream type-led, gradient word | previewed | | |
