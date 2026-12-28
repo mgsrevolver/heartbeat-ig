@@ -95,7 +95,7 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-16 | 2026-12-16-tech-with-women-club | Featured community | Carousel (5), cover: gradient + community logo | posted | media id 17877192240637316 | |
 | 2026-12-17 | 2026-12-17-members-25-to-70s | Customer story | Video (21s incl. 3s stinger), source: Heartbeat: Accessible for All Ages (Lea Turner, unnamed), cover: cream/gradient split type-led | previewed | | |
 | 2026-12-18 | 2026-12-18-any-language | Feature, shown | Carousel (5), cover: night type-led + greeting pills | posted | 17927256075526666 | |
-| 2026-12-19 | 2026-12-19-branded-app-no-apple-emails | Feature, shown | Video (27s incl. 3s stinger), source: Heartbeat App: Enterprise Features for All (Spring Townhall, Murtaza), cover: cream type-led, gradient word | previewed | | |
+| 2026-12-19 | 2026-12-19-branded-app-no-apple-emails | Feature, shown | Video (27s incl. 3s stinger), source: Heartbeat App: Enterprise Features for All (Spring Townhall, Murtaza), cover: cream type-led, gradient word | dropped (Clay: quote milked)  | | |
 | 2026-12-20 | 2026-12-20-before-first-paid-member | Playbook / tips | Carousel (5), cover: checklist cards on cream | previewed | | |
 | 2026-12-21 | 2026-12-21-fail-and-learn | Playbook / tips | Video (25s incl. 3s stinger), source: Embrace Failure, Learn, Move Forward (Lea Turner, unnamed), cover: night type-led gradient word | publishing | uploadId 509b037a-7e9a-4c02-aa84-5329060cb917 | |
 | 2026-12-22 | 2026-12-22-meilen-master | Featured community | Carousel (5), cover: gradient + community logo | posted | media id 18661901617026619 | |
@@ -103,4 +103,5 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-24 | 2026-12-24-guest-list-templates | Featured community | Carousel (5), cover: cream big-number | previewed | | |
 | 2026-12-26 | 2026-12-26-not-a-solo-journey | Customer story | Video (16s incl. 3s stinger), source: Why Transformation Shouldn’t Be a Solo Journey (unnamed leader), cover: pink-orange gradient type-led | previewed | | |
 | 2026-12-27 | 2026-12-27-small-and-paid | Proof in numbers | Carousel (5), cover: night type-led big-number | previewed | | |
-| 2026-12-28 | 2026-12-28-apple-of-community | Feature, shown | Video (about 11s incl. 3s stinger), source: Heartbeat: The Apple of Community Platforms (Lea Turner, unnamed), cover: cream type-led, gradient word | previewed | | |
+| 2026-12-28 | 2026-12-28-apple-of-community | Feature, shown | Video (about 11s incl. 3s stinger), source: Heartbeat: The Apple of Community Platforms (Lea Turner, unnamed), cover: cream type-led, gradient word | dropped (Clay: quote milked)  | | |
+| 2026-12-28 | 2026-12-28-small-things-loyalty | Creator-economy observation | Video (about 17s incl. 3s stinger), source: Prioritizing Accessibility Builds Loyalty (unnamed leader), cover: pink-orange gradient type-led | previewed | | |
