@@ -105,3 +105,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-27 | 2026-12-27-small-and-paid | Proof in numbers | Carousel (5), cover: night type-led big-number | previewed | | |
 | 2026-12-28 | 2026-12-28-apple-of-community | Feature, shown | Video (about 11s incl. 3s stinger), source: Heartbeat: The Apple of Community Platforms (Lea Turner, unnamed), cover: cream type-led, gradient word | dropped (Clay: quote milked)  | | |
 | 2026-12-28 | 2026-12-28-small-things-loyalty | Creator-economy observation | Video (about 17s incl. 3s stinger), source: Prioritizing Accessibility Builds Loyalty (unnamed leader), cover: pink-orange gradient type-led | posted | | https://www.instagram.com/reel/DhgMSYRhW21/ |
+| 2026-12-29 | 2026-12-29-lions-behavior | Featured community | Carousel (5), cover: cream + community logo | previewed | | |
