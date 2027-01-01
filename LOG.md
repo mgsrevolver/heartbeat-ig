@@ -109,3 +109,4 @@ Newest first. The routine adds a row when it previews a post and updates it when
 | 2026-12-29 | 2026-12-29-lions-behavior | Featured community | Carousel (5), cover: cream + community logo | posted | | https://www.instagram.com/join.heartbeat/ (media id not retrieved) |
 | 2026-12-29 | 2026-12-29-small-business-community | Featured community | Carousel (6), cover: full-bleed founder photo, dark fade; posted by hand from Cortex, collab invite to @amandahughes.uk | posted | media id 18111573278536381 | |
 | 2026-12-30 | 2026-12-30-take-the-risk | Playbook / tips | Video (20s incl. 3s stinger), source: Embrace Risk for Growth (Lea Turner, unnamed), cover: night type-led gradient word | previewed | | |
+| 2027-01-01 | 2027-01-01-freelancing-lonely | Featured community | Video (15s incl. 3s stinger), source: A Freelance Community Growing With Less Than 3% Churn (Eleanor Steele, MedComms Hub), cover: solid pink type-led + community avatar | previewed | | |
